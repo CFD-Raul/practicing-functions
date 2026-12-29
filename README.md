@@ -1,83 +1,42 @@
-﻿# 🚀 Practicing Functions
+# Practicing Python Functions
 
-![Repo Size](https://img.shields.io/github/repo-size/CFD-Raul/praaticando-functions?style=for-the-badge)
-![Top Language](https://img.shields.io/github/languages/top/CFD-Raul/praaticando-functions?style=for-the-badge)
-![Last Commit](https://img.shields.io/github/last-commit/CFD-Raul/praaticando-functions?style=for-the-badge)
+A collection of independent Python exercises focused on functions, reusable logic and working with collections.
 
+## Exercise index
 
-<b>Simple exercises to practice and understand functions</b>
-</p>
+| File | Concept |
+| --- | --- |
+| [Adding numbers recursively](ADDING%20NUMBERS%20RECURSIVELY.py) | Recursion and base cases |
+| [Calculating age](CALCULATING%20AGE.py) | Parameters and return values; year-based estimate |
+| [Calculating total sales](CALCULATING%20TOTAL%20SALES.py) | Numeric conversion, lists and sum |
+| [Character counter](CHARACTER%20COUNTER.py) | Functions and len |
+| [Combining product lists](COMBINING%20PRODUCT%20LISTS.py) | zip and formatted strings |
+| [Custom function generator](CUSTOM%20FUNCTION%20GENERATOR.py) | Nested functions and closures |
+| [Filtering even numbers](FILTERING%20EVEN%20NUMBERS.py) | filter and lambda |
+| [Lambda calculator](LAMBDA%20CALCULATOR.py) | Dictionary of operations and division-by-zero handling |
+| [Personalized greeting](PERSONALIZED%20GREETING.py) | Conditional logic inside a function |
+| [Type converter](TYPE%20CONVERTER.py) | List comprehensions, int and isinstance |
 
----
+## Run an exercise
 
-## 📌 Overview
-
-This repository contains simple examples and exercises focused on practicing **functions**.
-
-It is a study-oriented project aimed at reinforcing core programming concepts through hands-on code.
-
----
-
-## 🧠 Topics Covered
-
-* Function definition
-* Parameters and arguments
-* Return values
-* Basic usage of functions in Python
-
----
-
-## 🛠️ Technologies
-
-* Python
-
----
-
-## 📂 Project Structure
+Requires Python 3. Run one script at a time.
 
 ```bash
-📦 praticando-functions
- ┣ 📜 functions_basics.py
- ┣ 📜 examples.py
- ┣ 📜 exercises.py
- ┗ 📜 README.md
+git clone https://github.com/CFD-Raul/practicing-functions.git
+cd practicing-functions
+python "CALCULATING TOTAL SALES.py"
 ```
 
----
+Enter a space-separated list of example sales values (such as 12 8.5 20) to practice converting and summing numbers.
 
-## ▶️ How to Run
+## Learning focus
 
-```bash
-# Clone the repository
-git clone https://github.com/CFD-Raul/praticando-functions.git
+Functions, arguments, return values, recursion, lambda expressions, closures, list handling and decomposing problems.
 
-# Enter the folder
-cd praticando-functions
+Some scripts assume valid inputs; the recursive sum expects a positive integer. These examples are study material rather than complete business applications.
 
-# Run a file
-python filename.py
-```
+Author: [Raul Carneiro Fernandes](https://github.com/CFD-Raul).
 
----
+## About this repository
 
-## 💻 Example
-
-```python
-def greet(name):
-    return f"Hello, {name}!"
-
-print(greet("World"))
-```
-
----
-
-## 👨‍💻 Author
-
-Raul
-[https://github.com/CFD-Raul](https://github.com/CFD-Raul)
-
----
-
-## 💡 Notes
-
-This is a simple study project focused on practicing fundamental concepts.
+This is a learning repository, not a production-ready application. The original exercises are preserved; this documentation was organized with AI assistance.
